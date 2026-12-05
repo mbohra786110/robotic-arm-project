@@ -6,7 +6,7 @@ A six-degree-of-freedom robotic arm developed as a group engineering project usi
 
 ## Project Overview
 
-This project focuses on designing and developing a robotic arm capable of controlled multi-joint movement through computer-based software.
+This project focuses on designing and developing a robotic arm capable of controlled multi-joint movement through gaming controller.
 
 The project combines mechanical design, 3D printing, electronics, embedded programming, and robotic motion control.
 
@@ -26,12 +26,12 @@ The project combines mechanical design, 3D printing, electronics, embedded progr
 - Six independently controlled joints
 - Servo motor-based movement
 - ESP32-based embedded control
-- Computer-controlled operation
+- controller controlled movement 
 - 3D-printed mechanical structure
 
 ## System Architecture
 
-The computer acts as the control interface and communicates movement commands to the ESP32. The ESP32 processes these commands and controls the servo motors to produce the required joint movements.
+The computer provides the code for the working of the arm and a simulation gives a view for what movements are being done with the arm the gaming controller acts as the control interface and communicates movement commands to the ESP32. The ESP32 processes these commands and controls the servo motors to produce the required joint movements.
 
 **Control Flow:**
 
@@ -40,16 +40,18 @@ Computer Software → ESP32 → Servo Motors → Robotic Arm Movement
 ## Hardware Components
 
 - ESP32 development board
-- Servo motors (add exact models)
+- pca9685
+- mg996 and sg90 servos
 - 3D-printed structural components
-- Power supply
+- Powe supply (smps) 
 - Connecting wires and other electronic components
+- gaming controller 
 
 ## Software and Technologies
 
-- Embedded C/C++ (if used)
-- Arduino IDE / ESP-IDF (specify what you used)
-- Computer-side control software (specify language/platform)
+- coded with vscode
+- a html simulation for the movement of the robotic arm
+- contolled using the gaming controller 
 
 ## Learning Outcomes
 
@@ -61,13 +63,11 @@ Through this project, we explored:
 - 3D printing and mechanical assembly
 - Computer-to-microcontroller communication
 - Collaborative engineering and problem-solving
-
+- Simulation making 
+  
 ## Future Improvements
 
-- Improved movement accuracy
-- Smooth motion and trajectory control
 - Inverse kinematics implementation
-- Better computer control interface
 - Improved mechanical stability
 
 ## Contributors
