@@ -51,13 +51,6 @@ Computer Software → ESP32 → Servo Motors → Robotic Arm Movement
 - Arduino IDE / ESP-IDF (specify what you used)
 - Computer-side control software (specify language/platform)
 
-## Repository Structure
-
-- `code/` – Source code for the robotic arm
-- `images/` – Project photographs and demonstrations
-- `cad-designs/` – Mechanical CAD files
-- `documentation/` – Circuit diagrams and project documentation
-
 ## Learning Outcomes
 
 Through this project, we explored:
@@ -80,8 +73,6 @@ Through this project, we explored:
 ## Contributors
 
 This project was developed collaboratively as a group project.
-
-Add the names and contributions of all team members here.
 
 ## Project Status
 
